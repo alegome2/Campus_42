@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parser_flags.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: alegome2 <alegome2@student.42malaga.com    +#+  +:+       +#+        */
+/*   By: joquinta <joquinta@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/23 10:52:56 by alegome2          #+#    #+#             */
-/*   Updated: 2026/11/23 10:55:29 by alegome2         ###   ########.fr       */
+/*   Created: 2026/11/23 10:52:56 by joquinta          #+#    #+#             */
+/*   Updated: 2026/11/26 12:02:54 by joquinta         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,7 +34,7 @@ int	parse_flag(t_data *data, char *str)
 {
 	if (ft_strcmp(str, "--bench") == 0)
 	{
-		if (data->bench == 1)
+		if (data->bench != 0)
 			return (0);
 		data->bench = 1;
 		return (1);

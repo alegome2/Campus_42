@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   push_swap.h                                        :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: alegome2 <alegome2@student.42malaga.com    +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/19 11:12:20 by alegome2          #+#    #+#             */
-/*   Updated: 2026/11/25 10:40:47 by alegome2         ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   push_swap.h                                       :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: alegome2 <alegome2@student.42malaga.com>  #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/19 11:12:20 by alegome2         #+#    #+#              */
+/*   Updated: 2026/11/26 12:27:13 by alegome2        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -101,9 +101,6 @@ size_t	ft_strlen(const char *str);
 void	ft_putstr_fd(char *s, int fd);
 char	*ft_itoa(int n);
 void	ft_putnbr_fd(int n, int fd);
-
-int	main(int argc, char **argv);
-
-t_node	*create_mock_stack(int *arr, int size);
+int		main(int argc, char **argv);
 
 #endif

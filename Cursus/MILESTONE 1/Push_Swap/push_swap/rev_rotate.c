@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   rev_rotate.c                                      :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: joquinta <joquinta@student.42malaga.com>  #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/02 17:52:44 by joquinta         #+#    #+#              */
-/*   Updated: 2026/11/24 10:26:51 by joquinta        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   rev_rotate.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: joquinta <joquinta@student.42malaga.com    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/02 17:52:44 by joquinta          #+#    #+#             */
+/*   Updated: 2026/11/26 10:07:21 by joquinta         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,7 +36,8 @@ void	rra(t_data *s_data)
 	if (!s_data->stack_a || s_data->stack_a->next == NULL)
 		return ;
 	reverse_rotate(&s_data->stack_a);
-	write(1, "rra\n", 4);
+	if (s_data->bench != 2)
+		write(1, "rra\n", 4);
 	s_data->total_count++;
 	s_data->rra_count++;
 	return ;
@@ -47,7 +48,8 @@ void	rrb(t_data *s_data)
 	if (!s_data->stack_b || s_data->stack_b->next == NULL)
 		return ;
 	reverse_rotate(&s_data->stack_b);
-	write(1, "rrb\n", 4);
+	if (s_data->bench != 2)
+		write(1, "rrb\n", 4);
 	s_data->total_count++;
 	s_data->rrb_count++;
 	return ;
@@ -62,7 +64,8 @@ void	rrr(t_data *s_data)
 	}
 	reverse_rotate(&s_data->stack_a);
 	reverse_rotate(&s_data->stack_b);
-	write(1, "rrr\n", 4);
+	if (s_data->bench != 2)
+		write(1, "rrr\n", 4);
 	s_data->total_count++;
 	s_data->rrr_count++;
 	return ;

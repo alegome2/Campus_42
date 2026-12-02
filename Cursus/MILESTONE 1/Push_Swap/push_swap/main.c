@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: alegome2 <alegome2@student.42malaga.com    +#+  +:+       +#+        */
+/*   By: joquinta <joquinta@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/12 11:01:46 by alegome2          #+#    #+#             */
-/*   Updated: 2026/11/24 13:25:23 by alegome2         ###   ########.fr       */
+/*   Created: 2026/11/12 11:01:46 by joquinta          #+#    #+#             */
+/*   Updated: 2026/11/26 12:04:15 by joquinta         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,7 @@ int	main(int argc, char **argv)
 	data.disorder = disorder(data.stack_a);
 	data.size_a = stack_size(data.stack_a);
 	router(&data);
-	if (data.bench == 1)
+	if (data.bench >= 1)
 		bench(&data);
 	free_stack(&data.stack_a);
 	free_stack(&data.stack_b);

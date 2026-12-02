@@ -6,7 +6,7 @@
 /*   By: joquinta <joquinta@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 11:03:45 by joquinta          #+#    #+#             */
-/*   Updated: 2026/11/24 12:50:41 by joquinta         ###   ########.fr       */
+/*   Updated: 2026/11/26 10:06:05 by joquinta         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,8 @@ void	pb(t_data *data)
 	data->stack_b = node_to_push;
 	data->size_a--;
 	data->size_b++;
-	write(1, "pb\n", 3);
+	if (data->bench != 2)
+		write(1, "pb\n", 3);
 	data->total_count++;
 	data->pb_count++;
 	return ;
@@ -52,7 +53,8 @@ void	pa(t_data *data)
 	data->stack_a = node_to_push;
 	data->size_a++;
 	data->size_b--;
-	write(1, "pa\n", 3);
+	if (data->bench != 2)
+		write(1, "pa\n", 3);
 	data->total_count++;
 	data->pa_count++;
 	return ;

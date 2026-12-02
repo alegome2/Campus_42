@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   swap.c                                            :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: joquinta <joquinta@student.42malaga.com>  #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/10/28 13:47:00 by joquinta         #+#    #+#              */
-/*   Updated: 2026/11/24 12:34:37 by joquinta        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   swap.c                                             :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: joquinta <joquinta@student.42malaga.com    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/10/28 13:47:00 by joquinta          #+#    #+#             */
+/*   Updated: 2026/11/26 10:08:56 by joquinta         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,7 +36,8 @@ void	sa(t_data *s_data)
 	if (!s_data->stack_a || !s_data->stack_a->next)
 		return ;
 	swap(&s_data->stack_a);
-	write(1, "sa\n", 3);
+	if (s_data->bench != 2)
+		write(1, "sa\n", 3);
 	s_data->total_count++;
 	s_data->sa_count++;
 	return ;
@@ -47,7 +48,8 @@ void	sb(t_data *s_data)
 	if (!s_data->stack_b || !s_data->stack_b->next)
 		return ;
 	swap(&s_data->stack_b);
-	write(1, "sb\n", 3);
+	if (s_data->bench != 2)
+		write(1, "sb\n", 3);
 	s_data->total_count++;
 	s_data->sb_count++;
 	return ;
@@ -60,7 +62,8 @@ void	ss(t_data *s_data)
 		return ;
 	swap(&s_data->stack_a);
 	swap(&s_data->stack_b);
-	write(1, "ss\n", 3);
+	if (s_data->bench != 2)
+		write(1, "ss\n", 3);
 	s_data->total_count++;
 	s_data->ss_count++;
 	return ;

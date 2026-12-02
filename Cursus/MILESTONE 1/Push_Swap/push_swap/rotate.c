@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   rotate.c                                          :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: joquinta <joquinta@student.42malaga.com>  #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/19 13:47:31 by joquinta         #+#    #+#              */
-/*   Updated: 2026/11/24 11:22:14 by joquinta        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   rotate.c                                           :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: joquinta <joquinta@student.42malaga.com    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/19 13:47:31 by joquinta          #+#    #+#             */
+/*   Updated: 2026/11/26 10:08:06 by joquinta         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,7 +36,8 @@ void	ra(t_data *s_data)
 	if (!s_data->stack_a || s_data->stack_a->next == NULL)
 		return ;
 	rotate(&s_data->stack_a);
-	write(1, "ra\n", 3);
+	if (s_data->bench != 2)
+		write(1, "ra\n", 3);
 	s_data->total_count++;
 	s_data->ra_count++;
 	return ;
@@ -47,7 +48,8 @@ void	rb(t_data *s_data)
 	if (!s_data->stack_b || s_data->stack_b->next == NULL)
 		return ;
 	rotate(&s_data->stack_b);
-	write(1, "rb\n", 3);
+	if (s_data->bench != 2)
+		write(1, "rb\n", 3);
 	s_data->total_count++;
 	s_data->rb_count++;
 	return ;
@@ -62,7 +64,8 @@ void	rr(t_data *s_data)
 	}
 	rotate(&s_data->stack_a);
 	rotate(&s_data->stack_b);
-	write(1, "rr\n", 3);
+	if (s_data->bench != 2)
+		write(1, "rr\n", 3);
 	s_data->total_count++;
 	s_data->rr_count++;
 	return ;
